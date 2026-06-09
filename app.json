@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "StreamBidla",
+    "slug": "stream-center",
+    "version": "1.0.0",
+    "android": {
+      "package": "com.streambidla.app"
+    },
+    "web": {
+      "display": "standalone",
+      "backgroundColor": "#000000",
+      "themeColor": "#000000",
+      "orientation": "portrait"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "0a04e010-354d-4ea9-b8f4-2c5114b1b0b5"
+      }
+    }
+  }
+}
